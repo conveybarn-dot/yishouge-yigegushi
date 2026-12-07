@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>《一首歌，一个故事》</title>
+    <link>https://conveybarn-dot.github.io/yishouge-yigegushi/</link>
+    <atom:link href="https://conveybarn-dot.github.io/yishouge-yigegushi/feed.xml" rel="self" type="application/rss+xml" />
+    <description>阿锦和阿棠每周聊一首 AI 做的歌，讲歌背后的故事，结尾完整放歌。</description>
+    <language>zh-CN</language>
+    <itunes:author>阿锦</itunes:author>
+    <itunes:owner>
+      <itunes:name>阿锦</itunes:name>
+      <itunes:email>xiegei2026@163.com</itunes:email>
+    </itunes:owner>
+    <itunes:category text="Music">
+      <itunes:category text="Music Commentary" />
+    </itunes:category>
+    <itunes:explicit>no</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:image href="https://conveybarn-dot.github.io/yishouge-yigegushi/cover.png" />
+    <item>
+      <title>《老戏台》：拆掉的戏台，为什么还在唱</title>
+      <description>阿锦和阿棠聊《老戏台》：奶奶、村口的老戏台、戏曲唱段与童声合唱，以及它为什么听起来最像真人在唱。开头先放副歌高潮，结尾完整放整首歌。两个版本收听链接：v1 https://suno.com/song/25451f7a-c23b-4de8-8bd9-a6f2a833e717 ，v2 https://suno.com/song/ecd7a33d-0c65-439d-a926-ee3281a99232</description>
+      <enclosure url="https://conveybarn-dot.github.io/yishouge-yigegushi/laoxitai-ep1.mp3" length="14924781" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-8590caac-7d22-4d06-9b0f-80cda1a6510e</guid>
+      <pubDate>Mon, 07 Dec 2026 16:25:00 GMT</pubDate>
+      <itunes:duration>622</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:image href="https://conveybarn-dot.github.io/yishouge-yigegushi/cover.png" />
+    </item>
+  </channel>
+</rss>
